@@ -1,8 +1,10 @@
-# Recherche
+# Matériels
+
+## Recherche
 Recherche de matériels
 
-# Devis
+## Devis
 Les devis se trouve dans le répertoire Matériels/Devis
-# Commande
+## Commande
 Commande de matériels
 
