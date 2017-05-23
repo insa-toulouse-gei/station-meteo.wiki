@@ -1,6 +1,6 @@
 # STATION METEO WIKI!
 
-[](http://www.lextronic.fr/doc/produit/img1_4452_1473323149.jpg)
+![](http://www.lextronic.fr/doc/produit/img1_4452_1473323149.jpg)
 
 # Exigences
 
@@ -19,7 +19,7 @@ Pour répondre à chacune des exigences nous avons retenu les éléments suivant
 
 |Grandeur physique |Capteur                |Interface
 |------------------|-----------------------|---------------
-| T°               | PT100 + conditionneur | 0V / 3,3V (vers ADC 12 bits)
+| T° | PT100 + conditionneur | 0V / 3,3V (vers ADC 12 bits)
 | Direction du vent| Girouette             | Réseau de résistances 
 | Vitesse du vent  | Anémomètre            | ILS
 | Pression atmosphérique | Baromètre       | <u>SPI</u> (et I2C)
@@ -37,3 +37,6 @@ Ces derniers sont fixés sur un mat et bénéficient d'un raccordement via des p
 |Anémomètre||
 |Girouette||
 |Jauge de pluie||
+
+![](http://img.20mn.fr/VSuKcRZyTHmrtcNlGElYlA/2048x1536-fit_pamela-anderson-alerte-malibu-1995.jpg)
+
