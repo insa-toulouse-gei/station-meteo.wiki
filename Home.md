@@ -15,33 +15,18 @@ Il y aura 1 station météo sur le toit du département et 6 station présentent
 # Matériels
 
 Pour répondre à chacune des exigences nous avons retenu les éléments suivant \:
+## Les capteurs
 
-## Analogique
-|Grandeur physique|Capteur|Sortie |
-|-----------------|-------|---------------
+|Grandeur physique |Capteur                |Interface
+|------------------|-----------------------|---------------
 | T°               | PT100 + conditionneur | 0V / 3,3V (vers ADC 12 bits)
-| Direction du vent| Girouette| Réseau de résistances 
-
-## Numérique
-|Grandeur physique|Capteur|Sortie |
-|-----------------|-------|---------------
-| Vitesse du vent| Anémomètre | ILS
-| Pression atmosphérique | Baromètre | <u>SPI</u> (et I2C)
-| Pluviométrie | jauge de pluie | contact à fermeture pour 0,2794 mm d'eau
+| Direction du vent| Girouette             | Réseau de résistances 
+| Vitesse du vent  | Anémomètre            | ILS
+| Pression atmosphérique | Baromètre       | <u>SPI</u> (et I2C)
+| Pluviométrie     | Jauge de pluie        | Contact à fermeture pour 0,2794 mm d'eau
+| Luminosité       | [Module "Light Click Board"]()| SPI (MISO seulement)
  
-## Capteurs
-
-### 1ère solution : Achat de capteurs individuels
-
-#### Anémomètre / girouette
-
-Pro-WSF-10030P-Peet Bros : 110 €
-
-#### Baromètre
-
-Le BMP280 I2C/SPI développé pour Raspberry Pi
-
-### 2ème solution : Achat d'un ensemble de capteur
+## Les capteurs
 
 Kit station [Weather Sensor Assembly p/n 80422](http://www.lextronic.fr/P4452-capteurs-pour-station-mto.html) \([Datasheet](https://www.sparkfun.com/datasheets/Sensors/Weather/Weather%20Sensor%20Assembly..pdf)\)
 à 86,51 €, composé de 3 capteurs distincts. Un anémomètre, une jauge de pluie et d'une girouette.
@@ -49,6 +34,6 @@ Ces derniers sont fixés sur un mat et bénéficient d'un raccordement via des p
 
 |Capteur | Datasheet | Commentaire
 |---|---|---
-|Anémomètre|
-|Girouette|
-|Jauge de pluie|
+|Anémomètre||
+|Girouette||
+|Jauge de pluie||
