@@ -35,15 +35,15 @@ Le bras du capteur de vent se monte sur le mât en métal constitué de 2 pièce
 câble en place. Des vis sont fournies pour sécuriser les capteurs sur le bras.<br>
 Le pluviomètre peut être monté plus bas sur le mât en utilisant son propre bras de montage et la vis, ou il peut être monté de manière indépendante.
 
-** <u>Le pluviomètre</u> ** <br>
+<b><u>Le pluviomètre</u></b> <br>
 Le pluviomètre est un godet basculant à auto-vidange. Chaque (0.011") 0.2794 mm de pluie provoque la fermeture momentanée du contact qui peut être enregistrée avec un compteur numérique ou une entrée d'interruption de microcontrôleur.
 Le commutateur de la jauge est relié aux 2 conducteurs centraux de la prise RJ11.
 
-** <u>un anémomètre</u> ** <br>
+<b><u>un anémomètre</u></b> <br>
 L'anémomètre à cuillères mesure la vitesse du vent en fermant un contact comme si un aimant se déplace devant un commutateur. Une vitesse de vent de (1,492 MPH) 2,4 km/h ferme l'interrupteur une fois par seconde.<br>
 L'anémomètre est relié aux 2 conducteurs intérieurs du câble RJ11 partagé par l'anémomètre et la girouette (broches 2 et 3.)
 
-** <u>une girouette</u> ** <br>
+<b><u>une girouette</u></b> <br>
 Il dispose de 8 commutateurs, chacun connecté à une résistance différente. L'aimant de la palette peut fermer 2 interrupteurs en même temps, ce qui permet d'indiquer jusqu'à 16 positions différentes. Une résistance externe peut être utilisée pour former un diviseur de tension, produisant une tension de sortie qui peut être mesurée avec un convertisseur analogique-numérique.
 
 # Machin
